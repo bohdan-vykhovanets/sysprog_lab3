@@ -1,0 +1,4 @@
+VAR x = 10 + 5 * 2;
+VAR y = x / 4;
+PRINT y;
+PRINT y * 3;
